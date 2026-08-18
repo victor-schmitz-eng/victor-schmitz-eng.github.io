@@ -1,0 +1,24 @@
+# ===== Files NOT part of the published website =====
+# (Everything else in this folder — the .html pages and the linked report
+#  PDFs — gets published. Images are already embedded inside the HTML.)
+
+# Working source files & website-inspiration images
+*.docx
+*.jpg
+*.png
+
+# Exact duplicate of index.html (index.html is the site's front page)
+portfolio.html
+
+# PDFs that no page links to
+Victor_Schmitz_CV_2.pdf
+ENTREGA PE2_limpiado.pdf
+PE3_15.01.25_visual_pasarela.pdf
+
+# Empty repo folder accidentally created inside this one (safe to delete)
+victor-schmitz-eng.github.io/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
