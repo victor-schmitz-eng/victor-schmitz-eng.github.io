@@ -5,6 +5,7 @@
 # Working source files & website-inspiration images
 *.docx
 *.jpg
+*.jpeg
 *.png
 
 # Exact duplicate of index.html (index.html is the site's front page)
